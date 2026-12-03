@@ -14,7 +14,7 @@ if (is_dir(__DIR__ . '/vendor')) {
 
 return [
 	'plugin' => [
-		'version' => '19.0',
+		'version' => '19.0.1',
 		'dependencies' => [
 			'profile' => [
 				'must_be_active' => false,
