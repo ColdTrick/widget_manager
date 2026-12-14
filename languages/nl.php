@@ -28,6 +28,7 @@ return array (
   'widget_manager:widget_page:title:help' => 'Het optioneel opslaan van een titel toont deze op de widget pagina.',
   'widget_manager:widget_page:show_description' => "Toon omschrijving op widget pagina",
   'widget_manager:widget_page:show_description:help' => "Toont de omschrijving op de widget indien geactiveerd. Als het niet is geactiveerd zie je de omschrijving mogelijk enkel in lijsten en zoekresultaten.",
+  'widget_manager:widget_page:tags:help' => "Deze tags worden niet op de pagina getoond, maar zijn bedoeld om vindbaarheid te verbeteren.",
   'widget_manager:forms:manage_widgets:context' => 'Beschikbaar in de context',
   'widget_manager:forms:manage_widgets:can_add' => 'Kan worden toegevoegd',
   'widget_manager:forms:manage_widgets:multiple' => 'Meerdere widgets toegestaan',

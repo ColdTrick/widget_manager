@@ -47,6 +47,14 @@ echo elgg_view_field([
 ]);
 
 echo elgg_view_field([
+	'#type' => 'tags',
+	'#label' => elgg_echo('tags'),
+	'#help' => elgg_echo('widget_manager:widget_page:tags:help'),
+	'name' => 'tags',
+	'value' => $entity?->tags,
+]);
+
+echo elgg_view_field([
 	'#type' => 'select',
 	'#label' => elgg_echo('widget_manager:settings:extra_contexts:layout'),
 	'#help' => elgg_echo('widget_manager:settings:extra_contexts:layout:help'),

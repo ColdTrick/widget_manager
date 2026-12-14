@@ -96,6 +96,7 @@ return [
 	'widget_manager:widget_page:title:help' => "Setting a title, will display a title on the widget page. This is optional.",
 	'widget_manager:widget_page:show_description' => "Show description on the page",
 	'widget_manager:widget_page:show_description:help' => "If enabled the description will be shown on the widget page. If disabled you will probably only see it in listings like in search.",
+	'widget_manager:widget_page:tags:help' => "These tags are not shown on the widget page but are intended to improve findability.",
 
 	// actions
 	// manage

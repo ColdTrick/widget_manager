@@ -31,6 +31,7 @@ if (elgg_is_admin_logged_in()) {
 
 $entity->title = get_input('title');
 $entity->description = get_input('description');
+$entity->tags = get_input('tags');
 $entity->show_description = (bool) get_input('show_description');
 $entity->layout = get_input('layout');
 
