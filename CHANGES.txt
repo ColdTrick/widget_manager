@@ -1,6 +1,10 @@
 Version history
 ===============
 
+19.1 (2026-12-17):
+
+- added: widget page now has tags for improved findability
+
 19.0.1 (2026-12-03):
 
 - several small chores/fixes
